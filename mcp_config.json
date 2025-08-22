@@ -1,0 +1,89 @@
+{
+  "mcpServers": {
+    "fetch": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["mcp-server-fetch"]
+    },
+    "wan": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "tool.py"]
+    },
+    "puppeteer": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-puppeteer"]
+    },
+    "bingcn": {
+      "command": "npx",
+      "args": [
+        "bing-cn-mcp"
+      ]
+    },
+    "github": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_GITHUB_PAT_HERE"
+      }
+    },
+    "times_get": {
+        "command": "uvx",
+        "args": [
+          "mcp-server-time"
+        ]
+      },
+      "okppt": {
+      "args": [
+        "mcp-server-okppt"
+      ],
+      "command": "uvx"
+    },
+    "promptx": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "-f",
+        "--registry",
+        "https://registry.npmjs.org",
+        "dpml-prompt@beta",
+        "mcp-server"
+      ]
+    },
+    "claude-code-mcp": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\Administrator\\Desktop\\python\\mcp_server\\claude-code-mcp\\dist\\index.js"
+      ],
+      "type": "stdio"
+    },
+    "markmap": {
+      "args": [
+        "-y",
+        "@jinzcdev/markmap-mcp-server"
+      ],
+      "command": "npx",
+      "env": {
+        "MARKMAP_DIR": "/path/to/output/directory"
+      },
+      "type": "stdio"
+    },
+    "basic-memory": {
+      "args": [
+        "basic-memory",
+        "mcp"
+      ],
+      "command": "uvx"
+    },
+    "bilibili": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@wangshunnn/bilibili-mcp-server"
+      ]
+    }
+  }
+}
